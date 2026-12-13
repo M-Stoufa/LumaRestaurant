@@ -1,5 +1,10 @@
 # LÜMA — Italian Kitchen & More
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-181717?style=flat-square&logo=github&logoColor=white)
+
 A five-page static website for **LÜMA — Italian Kitchen & More**, a restaurant in
 Le Kef, Tunisia. Built from the restaurant's own photographs and menu screenshots,
 with no framework, no build step and no runtime dependencies.
@@ -119,6 +124,15 @@ site is fully static, there is no build command or environment configuration.
 
 `noindex,nofollow` is intentional while the site is an unapproved demonstration. Remove
 it only after the owner has confirmed the content, prices and business details.
+
+## What I learned
+
+- **Content is the interface.** Turning 217 dishes into real HTML — searchable, filterable,
+  accessible — beat a PDF or a photo of the menu in every measurable way.
+- **“Demo” and “official” are different products.** Keeping `noindex`, documenting every
+  unverified price and writing down what must be confirmed made the handoff honest.
+- **Accessibility is verifiable.** Skip links, `aria-pressed` filters, an `aria-live`
+  result count and a keyboard lightbox were tested with a DOM harness, not assumed.
 
 ## Before an official launch
 
